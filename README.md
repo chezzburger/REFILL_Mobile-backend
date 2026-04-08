@@ -1,3 +1,5 @@
+This is the backend for our PoS system for water refilling stations. Below is the structure and other stuffs. :D
+
 # Django Backend - Refill Web
 
 Full-stack Django REST Framework backend with MySQL support and CORS configuration for React frontend.
